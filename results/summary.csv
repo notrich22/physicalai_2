@@ -1,0 +1,6 @@
+experiment,checkpoint_iteration,training_mean_reward,successes_out_of_10,time_seconds,time_basis
+baseline,1000,1411.96,10,6014,training completion output
+max_iters_500,499,691.88,0,3078,training completion output
+box_target_strong,1000,1023.83,0,5635,training completion output
+qpos_strong,1000,4536.45,0,4434,training completion output
+no_floor_collision_x10,950,1714.9,10,5747,TensorBoard to checkpoint
